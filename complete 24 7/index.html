@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oil24/7 - Benzin Yetkazib Berish</title>
+  <meta name="description" content="Oil24/7 - 24 soat benzin va dizel yetkazib berish xizmati. Tezkor, ishonchli va hamyonbop narxlar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="stylee.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#home">Oil24<span>/7</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a href="#pricing">Narxlar</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <p class="tag">24/7 xizmat</p>
+          <h1>Benzin va dizelni tezkor yetkazib berish xizmati</h1>
+          <p class="hero-text">
+            Oil24/7 bilan istalgan vaqtda yoqilg‘i buyurtma qiling. Biz shaharning barcha hududlariga
+            tezkor yetkazib beramiz.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Narxlarni ko‘rish</a>
+            <a href="#contact" class="btn btn-secondary">Buyurtma berish</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Bugungi holat</h3>
+          <div class="status-row">
+            <span>Benzin AI-92</span>
+            <strong>13 200 so'm/l</strong>
+          </div>
+          <div class="status-row">
+            <span>Dizel</span>
+            <strong>12 400 so'm/l</strong>
+          </div>
+          <div class="status-row">
+            <span>Yetkazish</span>
+            <strong>20-35 daqiqa</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title">Xizmatlarimiz</h2>
+        <div class="grid cards-3">
+          <article class="card">
+            <h3>24/7 Yetkazib berish</h3>
+            <p>Kun-u tun ishlaymiz. Tezkor kurerlar orqali yoqilg‘ini manzilingizga olib boramiz.</p>
+          </article>
+          <article class="card">
+            <h3>Avtopark uchun</h3>
+            <p>Kompaniyalar uchun maxsus tariflar, oylik hisobot va doimiy ta'minot xizmatlari.</p>
+          </article>
+          <article class="card">
+            <h3>Shoshilinch yordam</h3>
+            <p>Yo‘lda yoqilg‘i tugadimi? 1 tugma bilan buyurtma bering, yaqin ekipaj yuboriladi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title">Narx kalkulyatori</h2>
+        <div class="calculator">
+          <div class="field">
+            <label for="fuelType">Yoqilg‘i turi</label>
+            <select id="fuelType">
+              <option value="13200">Benzin AI-92 (13 200 so'm)</option>
+              <option value="14200">Benzin AI-95 (14 200 so'm)</option>
+              <option value="12400">Dizel (12 400 so'm)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="liters">Miqdor (litr)</label>
+            <input id="liters" type="number" min="1" value="20" />
+          </div>
+          <div class="field">
+            <label for="delivery">Yetkazish turi</label>
+            <select id="delivery">
+              <option value="15000">Standart (15 000 so'm)</option>
+              <option value="25000">Tezkor (25 000 so'm)</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="calcBtn">Hisoblash</button>
+          <p class="result" id="result">Jami: 279 000 so'm</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <h2 class="section-title">Nega Oil24/7?</h2>
+          <ul class="features">
+            <li>100% sifat nazoratidan o‘tgan yoqilg‘i</li>
+            <li>Shaffof narx va yashirin to‘lovlar yo‘q</li>
+            <li>Telefon orqali 2 daqiqada buyurtma</li>
+            <li>10 000+ muvaffaqiyatli yetkazib berish</li>
+          </ul>
+        </div>
+        <div class="about-badge">
+          <h3>4.9/5 reyting</h3>
+          <p>Mijozlar ishonchi - bizning eng katta qadriyatimiz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Aloqa</h2>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Ismingiz" required />
+          <input type="tel" id="phone" placeholder="Telefon raqam" required />
+          <textarea id="message" rows="4" placeholder="Buyurtma izohi"></textarea>
+          <button class="btn btn-primary" type="submit">Buyurtma yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>© 2026 Oil24/7. Barcha huquqlar himoyalangan.</p>
+      <a href="#home">Yuqoriga</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Yuqoriga chiqish">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
